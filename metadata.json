@@ -1,0 +1,6 @@
+{
+  "name": "FieldCam Pro",
+  "description": "Kamera Timestamp Lapangan profesional dengan Kompas & Mini Map real-time, Mode Pengerjaan 4 kategori, upload otomatis ke Google Drive, dan berbagi ke WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
